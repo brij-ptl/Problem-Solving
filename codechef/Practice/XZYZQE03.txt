@@ -1,0 +1,8 @@
+// Problem: XZYZQE03
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/practice/course/pandas/TVJTPY/problems/XZYZQE03
+// Solved on: 2026-12-08T15:04:39.069Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
