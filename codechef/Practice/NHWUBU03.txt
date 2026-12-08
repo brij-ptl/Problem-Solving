@@ -3,6 +3,6 @@
 // Language: unknown
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/pandas/KZWUPQ/problems/NHWUBU03
-// Solved on: 2026-12-08T15:08:04.033Z
+// Solved on: 2026-12-08T15:08:12.429Z
 
 // source not captured automatically - copy it from the editor and use Manual Push
