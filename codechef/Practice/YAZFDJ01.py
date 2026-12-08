@@ -8,7 +8,7 @@ my_series = pd.Series(my_list)
 print(my_series)
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/pandas/LJFQTZ/problems/YAZFDJ01
-// Solved on: 2026-12-05T11:05:47.518Z
+// Solved on: 2026-12-08T14:56:33.619Z
 
 
 import pandas as pd
