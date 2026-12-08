@@ -7,8 +7,8 @@
 2023-01-05    20
 Freq: D, dtype: int64
 // Verdict: Accepted
-// URL: https://www.codechef.com/practice/course/pandas/IFAJBI/problems/JTGJPW01?tab=solution
-// Solved on: 2026-12-08T15:28:56.172Z
+// URL: https://www.codechef.com/practice/course/pandas/IFAJBI/problems/JTGJPW01
+// Solved on: 2026-12-08T15:33:50.126Z
 
 
 import pandas as pd
