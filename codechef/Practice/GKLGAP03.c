@@ -13,6 +13,6 @@ df2 = pd.DataFrame({
 })
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/pandas/SGFZRD/problems/GKLGAP03
-// Solved on: 2026-12-08T15:24:46.120Z
+// Solved on: 2026-12-08T15:24:55.613Z
 
 // source not captured automatically - copy it from the editor and use Manual Push
