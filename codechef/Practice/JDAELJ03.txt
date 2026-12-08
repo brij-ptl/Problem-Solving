@@ -1,0 +1,8 @@
+// Problem: JDAELJ03
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/practice/course/pandas/UNVNGO/problems/JDAELJ03
+// Solved on: 2026-12-08T15:20:44.573Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
